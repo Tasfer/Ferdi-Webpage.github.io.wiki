@@ -1,0 +1,3 @@
+<footer>
+  <b><p>Contact details:</b> Ferdi | <b>Email:</b> <a href="mailto:ferdim99@gmail.com">ferdim99@gmail.com</a> <b>Contact Mobile Number:</b> <a href="+27737787678">+27737787678</a>
+</footer>
